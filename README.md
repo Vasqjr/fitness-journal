@@ -33,7 +33,7 @@ Fitness Journal is a full-stack fitness tracking application inspired by Strengt
 ## 🛠️ Tech Stack
 
 - **Frontend:** React, TypeScript, Vite, React Router, React Context, Axios, Recharts
-- **Backend:** Java 17, Spring Boot 3.4.5, Spring Security, JWT, Spring Data JPA, Maven
+- **Backend:** Java 25, Spring Boot 3.5.16, Spring Security, JWT, Spring Data JPA, Maven
 - **Database:** PostgreSQL with Flyway migrations and UUID primary keys
 - **DevOps:** Docker (multi-stage build), Docker Compose, Kubernetes (Minikube)
 
